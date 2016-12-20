@@ -1,0 +1,1 @@
+Para contribuir com o projeto, pode clonar o projeto e enviar as alterações
